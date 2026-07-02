@@ -1,0 +1,2 @@
+Example command:
+python scripts/run_mimic.py --data-dir data/mydata3 --num-patients 8467 --num-classes 6 --ratio 0.8
